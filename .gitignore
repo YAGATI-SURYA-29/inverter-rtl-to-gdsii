@@ -1,0 +1,11 @@
+runs/
+*.vcd
+*.fst
+*.vvp
+inverter_sim
+sim_*
+obj_dir/
+.DS_Store
+__pycache__/
+*.pyc
+*.swp

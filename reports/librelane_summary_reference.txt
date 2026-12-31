@@ -1,0 +1,25 @@
+LibreLane Signoff Summary Reference (RUN_2026-12-27_11-13-48)
+==============================================================
+Design: inverter (SkyWater 130nm HD)
+
+Area (um^2):
+  Die area (60 x 60 um)     : 3600.00
+  Core area                 : 1856.78
+  Inverter (inv_4)          : 6.256
+  Timing repair buffers (2x): 10.0096
+  Tap cells                 : 30.0288
+  Total non-filler stdcell  : 46.2944 (utilization: 2.49%)
+  Fillers & decaps          : 1810.49
+
+Timing (in -> out, subtracting 2.000 ns external input delay):
+  nom_ff_n40C_1v95 : 253.8 ps (slack: 5.496 ns, MET)
+  nom_tt_025C_1v80 : 373.6 ps (slack: 5.376 ns, MET)
+  nom_ss_100C_1v60 : 682.0 ps (slack: 5.068 ns, MET)
+
+Power:
+  nom_tt_025C_1v80 total    : 1.181 uW (switching 0.818 uW, internal 0.363 uW, leakage 0.518 nW)
+  metrics.json worst-case   : 1.372 uW (switching 0.967 uW, internal 0.404 uW, leakage 0.626 nW)
+
+Checks:
+  Max slew / cap violations : 0 across all 9 corners
+  Power grid violations     : 0

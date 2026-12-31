@@ -1,0 +1,70 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO inverter
+  CLASS BLOCK ;
+  FOREIGN inverter ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 60.000 BY 60.000 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 24.340 10.640 25.940 49.200 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 30.030 54.280 31.630 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 21.040 10.640 22.640 49.200 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 26.730 54.280 28.330 ;
+    END
+  END VPWR
+  PIN in
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.159000 ;
+    PORT
+      LAYER met2 ;
+        RECT 29.530 0.000 29.810 0.280 ;
+    END
+  END in
+  PIN out
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.445500 ;
+    PORT
+      LAYER met3 ;
+        RECT 59.400 29.960 60.000 30.560 ;
+    END
+  END out
+  OBS
+      LAYER nwell ;
+        RECT 5.330 10.795 54.470 49.045 ;
+      LAYER li1 ;
+        RECT 5.520 10.795 54.280 49.045 ;
+      LAYER met1 ;
+        RECT 5.520 10.640 54.280 49.200 ;
+      LAYER met2 ;
+        RECT 21.070 0.560 52.350 49.145 ;
+        RECT 21.070 0.280 29.250 0.560 ;
+        RECT 30.090 0.280 52.350 0.560 ;
+      LAYER met3 ;
+        RECT 21.050 30.960 59.400 49.125 ;
+        RECT 21.050 29.560 59.000 30.960 ;
+        RECT 21.050 10.715 59.400 29.560 ;
+  END
+END inverter
+END LIBRARY
+

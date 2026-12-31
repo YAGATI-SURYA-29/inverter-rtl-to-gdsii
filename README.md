@@ -4,7 +4,8 @@ Standalone CMOS inverter ASIC flow from Verilog RTL to GDSII on
 SkyWater 130nm HD (`sky130_fd_sc_hd`) using LibreLane.
 
 ![Inverter Layout](signoff/render/inverter.png)
-
+### Full-Die KLayout View
+![Inverter KLayout View](signoff/render/inverter_klayout.png)
 ## Signoff Summary (`RUN_2026-12-27_11-13-48`)
 
 | Metric / Check | Value |
